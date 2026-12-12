@@ -1,0 +1,26 @@
+# ROS 2 Based Multi-Sensor ADAS
+
+An Advanced Driver Assistance System simulation
+developed using ROS 2 and Gazebo.
+
+## Planned Features
+
+- Lane Departure Warning
+- Lane Keeping Assistance
+- Forward Collision Warning
+- Automatic Emergency Braking
+- Adaptive Cruise Control
+- Pedestrian Detection
+
+## Technologies
+
+- Ubuntu 26.04
+- ROS 2 Lyrical
+- Gazebo Jetty
+- Python
+- OpenCV
+- LiDAR Processing
+
+## Project Status
+
+Currently learning ROS 2 fundamentals.
